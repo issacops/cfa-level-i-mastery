@@ -1,0 +1,18 @@
+[package]
+name = "cfa-mastery-desktop"
+version = "0.1.0"
+description = "Native Desktop Client for CFA Level I Mastery"
+authors = ["Antigravity AI"]
+edition = "2021"
+
+[lib]
+name = "cfa_mastery_desktop_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"

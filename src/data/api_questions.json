@@ -1,0 +1,770 @@
+[
+  {
+    "id": "q-api-port-portfolio-risk-and-return-part-i-8",
+    "topicId": "port",
+    "subtopicId": "port-2",
+    "conceptId": "port-2",
+    "text": "If an investor’s utility function is expressed as    U = E ( r ) −  1 2  A  σ 2     and the measure for risk aversion has a value of 2, the risk-averse investor is most likely to choose:",
+    "options": [
+      "A. Investment 1.",
+      "B. Investment 2.",
+      "C. Investment 3."
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Investment 2 provides the highest utility value (0.1836) for a\n               risk-averse investor who has a measure of risk aversion equal to 2.\n\n            \n               \n                  \n                  \n                     \n                        Investment\n                        Expected\n\nReturn (%)\n                        Expected\n\nStandard Deviation (%) \n                        Utility\n\n                           A = 2\n                     \n                  \n                  \n                     \n                        1\n                        18\n                        2\n                        0.1796\n                     \n                     \n                        2\n                        19\n                        8\n                        0.1836\n                     \n                     \n                        3\n                        20\n                        15\n                        0.1775\n                     \n                     \n                        4\n                        18\n                        30\n                        0.0900",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-portfolio-risk-and-return-part-i-9",
+    "topicId": "port",
+    "subtopicId": "port-2",
+    "conceptId": "port-2",
+    "text": "If an investor’s utility function is expressed as    U = E ( r ) −  1 2  A  σ 2     and the measure for risk aversion has a value of 4, the risk-averse investor is most likely to choose:",
+    "options": [
+      "A. Investment 1.",
+      "B. Investment 2.",
+      "C. Investment 3."
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Investment 1 provides the highest utility value (0.1792) for a\n               risk-averse investor who has a measure of risk aversion equal to 4.\n\n            \n               \n                  \n                  \n                     \n                        \n                           Investment\n                        \n                        \n                           Expected\n                           \n\n                           Return (%) \n                        \n                        \n                           Expected\n                           \n\n                           Standard Deviation (%)\n                        \n                        \n                           Utility\n                           \n\n                           \n                              A = 4\n                        \n                     \n                  \n                  \n                     \n                        1\n                        18\n                        2\n                        0.1792\n                     \n                     \n                        2\n                        19\n                        8\n                        0.1772\n                     \n                     \n                        3\n                        20\n                        15\n                        0.1550\n                     \n                     \n                        4\n                        18\n                        30\n                        0.0000",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-portfolio-risk-and-return-part-i-14",
+    "topicId": "port",
+    "subtopicId": "port-2",
+    "conceptId": "port-2",
+    "text": "A portfolio manager creates the following portfolio:\n\nSecurity\nSecurity Weight (%)\nExpected \nStandard Deviation (%)\n\n1\n30\n20\n\n2\n70\n12\n\nIf the covariance of returns between the two securities is −0.0240, the expected standard deviation of the portfolio is closest to:",
+    "options": [
+      "A. 2.4%.",
+      "B. 7.5%.",
+      "C. 9.2%."
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "σ  p o r t   =    w 1 2   σ 1 2  +  w 2 2   σ 2 2  + 2  w 1   w 2  C o v (   R 1   R 2   )       =     (  0.3  )  2    (  20 %  )  2  +   (  0.7  )  2    (  12 %  )  2  + 2 (  0.3  ) (  0.7  ) (  − 0.0240  )       =  (  0.3600 % + 0.7056 % − 1.008 %  )  0.5   =  (  0.0576 %  )  0.5   = 2.40 %",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-portfolio-risk-and-return-part-ii-29",
+    "topicId": "port",
+    "subtopicId": "port-2",
+    "conceptId": "port-2",
+    "text": "With respect to the capital asset pricing model, if the expected market risk premium is 6% the security with the highest expected return is:",
+    "options": [
+      "A. Security 1.",
+      "B. Security 2.",
+      "C. Security 3."
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Security 3 has the highest beta; thus, regardless of the value for the risk-free rate, Security 3 will have the highest expected return:\n\nE(Ri) = Rf + βi[E(Rm) – Rf]",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-portfolio-management-an-overview-3",
+    "topicId": "port",
+    "subtopicId": "port-1",
+    "conceptId": "port-1",
+    "text": "With respect to the formation of portfolios, which of the following statements is most accurate?",
+    "options": [
+      "A. Portfolios affect risk less than returns.",
+      "B. Portfolios affect risk more than returns.",
+      "C. Portfolios affect risk and returns equally."
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "As illustrated in the reading, portfolios reduce risk more than they increase returns.",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-portfolio-management-an-overview-4",
+    "topicId": "port",
+    "subtopicId": "port-1",
+    "conceptId": "port-1",
+    "text": "With respect to the portfolio management process, the asset allocation is determined in the:",
+    "options": [
+      "A. planning step.",
+      "B. feedback step.",
+      "C. execution step."
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The client’s objectives and constraints are established in the investment policy statement and are used to determine the client’s target asset allocation, which occurs in the execution step of the portfolio management process.",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-portfolio-management-an-overview-6",
+    "topicId": "port",
+    "subtopicId": "port-1",
+    "conceptId": "port-1",
+    "text": "With respect to the portfolio management process, the rebalancing of a portfolio’s composition is most likely to occur in the:",
+    "options": [
+      "A. planning step.",
+      "B. feedback step.",
+      "C. execution step."
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Portfolio monitoring and rebalancing occurs in the feedback step of the portfolio management process.",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-portfolio-management-an-overview-7",
+    "topicId": "port",
+    "subtopicId": "port-1",
+    "conceptId": "port-1",
+    "text": "An analyst gathers the following information for the asset allocations of three portfolios:\n\nPortfolio\nFixed Income (%)\nEquity (%)\nAlternative Assets (%)\n\n1\n25\n60\n15\n\n2\n60\n25\n15\n\n3\n15\n60\n25\n\nWhich of the portfolios is most likely appropriate for a client who has a high degree of risk tolerance?",
+    "options": [
+      "A. Portfolio 1.",
+      "B. Portfolio 2.",
+      "C. Portfolio 3."
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Portfolio 3 has the same equity exposure as Portfolio 1 and has a higher exposure to alternative assets, which have greater volatility (as discussed in the section of the reading comparing the endowments from Yale University and the University of Virginia).",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-portfolio-management-an-overview-9",
+    "topicId": "port",
+    "subtopicId": "port-1",
+    "conceptId": "port-1",
+    "text": "Which of the following institutional investors will most likely have the longest time horizon?",
+    "options": [
+      "A. Defined benefit plan.",
+      "B. University endowment.",
+      "C. Life insurance company."
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Most foundations and endowments are established with the intent of having perpetual lives. Although defined benefit plans and life insurance companies have portfolios with a long time horizon, they are not perpetual.",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-portfolio-management-an-overview-11",
+    "topicId": "port",
+    "subtopicId": "port-1",
+    "conceptId": "port-1",
+    "text": "Which of the following institutional investors is most likely to manage investments in mutual funds?",
+    "options": [
+      "A. Insurance companies.",
+      "B. Investment companies.",
+      "C. University endowments."
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Investment companies manage investments in mutual funds. Although endowments and insurance companies may own mutual funds, they do not issue or redeem shares of mutual funds.",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-portfolio-management-an-overview-12",
+    "topicId": "port",
+    "subtopicId": "port-1",
+    "conceptId": "port-1",
+    "text": "Which of the following investment products is most likely to trade at their net asset value per share?",
+    "options": [
+      "A. Exchange traded funds.",
+      "B. Open-end mutual funds.",
+      "C. Closed-end mutual funds."
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Open-end funds trade at their net asset value per share, whereas closed-end funds and exchange traded funds can trade at a premium or a discount.",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-portfolio-management-an-overview-15",
+    "topicId": "port",
+    "subtopicId": "port-1",
+    "conceptId": "port-1",
+    "text": "Which of the following pooled investments is most likely characterized by a few large investments?",
+    "options": [
+      "A. Hedge funds.",
+      "B. Buyout funds.",
+      "C. Venture capital funds."
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Buyout funds or private equity firms make only a few large investments in private companies with the intent of selling the restructured companies in three to five years. Venture capital funds also have a short time horizon; however, these funds consist of many small investments in companies with the expectation that only a few will have a large payoff (and that most will fail).",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-basics-of-portfolio-planning-and-construction-15",
+    "topicId": "port",
+    "subtopicId": "port-4",
+    "conceptId": "port-4",
+    "text": "After interviewing a client in order to prepare a written investment policy statement (IPS), you have established the following:\n\nThe client has earnings that have exceeded €120,000 (pre-tax) each year for the past five years.\n\nShe has no dependents.\n\nThe client’s subsistence needs are approximately €45,000 per year.\n\nThe client states that she feels uncomfortable with her lack of understanding of securities markets.\n\nAll of the client’s current savings are invested in short-term securities guaranteed by an agency of her national government.\n\nThe client’s responses to a standard risk assessment questionnaire suggest she has low risk tolerance.\n\nThe client is best described as having a:",
+    "options": [
+      "A. low ability to take risk, but a high willingness to take risk.",
+      "B. high ability to take risk, but a low willingness to take risk.",
+      "C. high ability to take risk and a high willingness to take risk."
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "On the one hand, the client has a stable, high income and no dependents. On the other hand, she exhibits above average risk aversion. Her ability to take risk is high, but her willingness to take risk is low.",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-the-behavioral-biases-of-individuals-2",
+    "topicId": "port",
+    "subtopicId": "port-4",
+    "conceptId": "port-4",
+    "text": "The advice “Don’t confuse brains with a bull market” is aimed at mitigating which of the following behavioral biases?",
+    "options": [
+      "A. Self-control",
+      "B. Conservatism",
+      "C. Overconfidence"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "This advice is specifically aimed at reducing self-attribution bias, a form of overconfidence bias. This bias may result in FMPs taking credit for investment success, as well as assigning responsibility to others for investment failures, when in reality the investment results reflect exogenous market forces.",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-the-behavioral-biases-of-individuals-3",
+    "topicId": "port",
+    "subtopicId": "port-4",
+    "conceptId": "port-4",
+    "text": "Status quo bias is least similar to which of the following behavioral biases?",
+    "options": [
+      "A. Endowment",
+      "B. Regret aversion",
+      "C. Confirmation"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Both endowment bias and regret-aversion bias often result in indecision or inertia—a typical outcome of status quo bias, in which people prefer to not make changes even when changes are warranted.",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-the-behavioral-biases-of-individuals-4",
+    "topicId": "port",
+    "subtopicId": "port-4",
+    "conceptId": "port-4",
+    "text": "Which strategy would best mitigate or prevent endowment bias?",
+    "options": [
+      "A. Actively seeking out information that challenges existing beliefs",
+      "B. When new information is presented, asking “How does this information change my forecast?”",
+      "C. Asking “Would you buy this security today at the current price?”"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Endowment bias refers to people attributing additional, unwarranted value to things they possess versus things they do not. This bias is evident in FMPs that systematically and materially overvalue securities in their portfolio versus securities not in their portfolio. The question “Would you buy this security today at the current price?” turns the investor’s attention to assessing the reasonableness of the current price as a buy price rather than solely as a selling price.",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-the-behavioral-biases-of-individuals-6",
+    "topicId": "port",
+    "subtopicId": "port-4",
+    "conceptId": "port-4",
+    "text": "In the 1980s, Japan was viewed by many FMPs as the model economy. Although its growth began to decelerate sharply by 1990, it was not until the mid to late 1990s that FMPs’ GDP forecasts were consistently achieved. By taking several years to adapt their forecasts to the lower growth environment, FMPs exhibited which behavioral bias?",
+    "options": [
+      "A. Mental accounting",
+      "B. Overconfidence",
+      "C. Conservatism"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Conservatism bias results in maintain or only slowly updating views and forecasts despite the presence of new information. FMPs in the 1990s were reluctant to update forecasts, despite materially different new information for several years.",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-introduction-to-risk-management-1",
+    "topicId": "port",
+    "subtopicId": "port-3",
+    "conceptId": "port-3",
+    "text": "Risk management in the case of individuals is best described as concerned with:",
+    "options": [
+      "A. hedging risk exposures.",
+      "B. maximizing utility while bearing a tolerable level of risk.",
+      "C. maximizing utility while avoiding exposure to undesirable risks."
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "For individuals, risk management concerns maximizing utility while taking risk consistent with individual’s level of risk tolerance.",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-introduction-to-risk-management-2",
+    "topicId": "port",
+    "subtopicId": "port-3",
+    "conceptId": "port-3",
+    "text": "Which of the following may be controlled by an investor?",
+    "options": [
+      "A. Risk",
+      "B. Raw returns",
+      "C. Risk-adjusted returns"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Many decision makers focus on return, which is not something that is easily controlled, as opposed to risk, or exposure to risk, which may actually be managed or controlled.",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-introduction-to-risk-management-3",
+    "topicId": "port",
+    "subtopicId": "port-3",
+    "conceptId": "port-3",
+    "text": "The process of risk management includes:",
+    "options": [
+      "A. minimizing risk.",
+      "B. maximizing returns.",
+      "C. defining and measuring risks being taken."
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Risks need to be defined and measured so as to be consistent with the organization’s chosen level of risk tolerance and target for returns or other outcomes.",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-introduction-to-risk-management-4",
+    "topicId": "port",
+    "subtopicId": "port-3",
+    "conceptId": "port-3",
+    "text": "The factors a risk management framework should address include all of the following except:",
+    "options": [
+      "A. communications.",
+      "B. policies and processes.",
+      "C. names of responsible individuals."
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "While risk infrastructure, which a risk management framework must address, refers to the people and systems required to track risk exposures, there is no requirement to actually name the responsible individuals.",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-introduction-to-risk-management-5",
+    "topicId": "port",
+    "subtopicId": "port-3",
+    "conceptId": "port-3",
+    "text": "Which of the following best describes activities that are supported by a risk management infrastructure?",
+    "options": [
+      "A. Risk tolerance, budgeting, and reporting",
+      "B. Risk tolerance, measurement, and monitoring",
+      "C. Risk identification, measurement, and monitoring"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Risk infrastructure refers to the people and systems required to track risk exposures and perform most of the quantitative risk analysis to allow an assessment of the organization’s risk profile. The risk management infrastructure identifies, measures, and monitors risks (among other things).",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-introduction-to-risk-management-6",
+    "topicId": "port",
+    "subtopicId": "port-3",
+    "conceptId": "port-3",
+    "text": "Risk governance:",
+    "options": [
+      "A. aligns risk management activities with the goals of the overall enterprise.",
+      "B. defines the qualitative assessment and evaluation of potential sources of risk in an organization.",
+      "C. delegates responsibility for risk management to all levels of the organization’s hierarchy."
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Risk governance is the top-down process that defines risk tolerance, provides risk oversight and guidance to align risk with enterprise goals.",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-introduction-to-risk-management-7",
+    "topicId": "port",
+    "subtopicId": "port-3",
+    "conceptId": "port-3",
+    "text": "Effective risk governance in an enterprise provides guidance on all of the following except:",
+    "options": [
+      "A. unacceptable risks.",
+      "B. worst losses that may be tolerated.",
+      "C. specific methods to mitigate risk for each subsidiary in the enterprise."
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Risk governance is not about specifying methods to mitigate risk at the business line level. Rather, it is about establishing an appropriate level of risk for the entire enterprise. Specifics of dealing with risk fall under risk management and the risk infrastructure framework.",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-introduction-to-risk-management-8",
+    "topicId": "port",
+    "subtopicId": "port-3",
+    "conceptId": "port-3",
+    "text": "A firm’s risk management committee would be expected to do all of the following except:",
+    "options": [
+      "A. approving the governing body’s proposed risk policies.",
+      "B. deliberating the governing body’s risk policies at the operational level.",
+      "C. providing top decision-makers with a forum for considering risk management issues."
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The risk management committee is a part of the risk governance structure at the operational level—as such, it does not approve the governing body’s policies.",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-introduction-to-risk-management-9",
+    "topicId": "port",
+    "subtopicId": "port-3",
+    "conceptId": "port-3",
+    "text": "Once an enterprise’s risk tolerance is determined, the role of risk management is to:",
+    "options": [
+      "A. analyze risk drivers.",
+      "B. align risk exposures with risk appetite.",
+      "C. identify the extent to which the enterprise is willing to fail in meeting its objectives."
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "When risk tolerance has been determined, the risk framework should be geared toward measuring, managing, and complying with the risk tolerance, or aligning risk exposure with risk tolerance. The risk tolerance decision begins by looking at what shortfalls within an organization would cause it to fail to achieve some critical goals and what are the organization’s risk drivers.",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-introduction-to-risk-management-10",
+    "topicId": "port",
+    "subtopicId": "port-3",
+    "conceptId": "port-3",
+    "text": "Which factor should most affect a company’s ability to tolerate risk?",
+    "options": [
+      "A. A stable market environment",
+      "B. The beliefs of the individual board members",
+      "C. The ability to dynamically respond to adverse events"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "If a company has the ability to adapt quickly to adverse events may allow for a higher risk tolerance. There are other factors, such as beliefs of board members and a stable market environment, which may but should not affect risk tolerance.",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-introduction-to-risk-management-11",
+    "topicId": "port",
+    "subtopicId": "port-3",
+    "conceptId": "port-3",
+    "text": "Which of the following is the correct sequence of events for risk governance and management that focuses on the entire enterprise? Establishing:",
+    "options": [
+      "A. risk tolerance, then risk budgeting, and then risk exposures.",
+      "B. risk exposures, then risk tolerance, and then risk budgeting.",
+      "C. risk budgeting, then risk exposures, and then risk tolerance."
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "In establishing a risk management system, determining risk tolerance must happen before specific risks can be accepted or reduced. Risk tolerance defines the appetite for risk. Risk budgeting determine how or where the risk is taken and quantifies the tolerable risk by specific metrics. Risk exposures can then be measured and compared against the acceptable risk.",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-introduction-to-risk-management-12",
+    "topicId": "port",
+    "subtopicId": "port-3",
+    "conceptId": "port-3",
+    "text": "Risk budgeting includes all of the following except:",
+    "options": [
+      "A. determining the target return.",
+      "B. quantifying tolerable risk by specific metrics.",
+      "C. allocating a portfolio by some risk characteristics of the investments."
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Risk budgeting does not include determining the target return. Risk budgeting quantifies and allocates the tolerable risk by specific metrics.",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-introduction-to-risk-management-13",
+    "topicId": "port",
+    "subtopicId": "port-3",
+    "conceptId": "port-3",
+    "text": "A benefit of risk budgeting is that it:",
+    "options": [
+      "A. considers risk tradeoffs.",
+      "B. establishes a firm’s risk tolerance.",
+      "C. reduces uncertainty facing the firm."
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The process of risk budgeting forces the firm to consider risk tradeoffs. As a result, the firm should choose to invest where the return per unit of risk is the highest.",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-introduction-to-risk-management-14",
+    "topicId": "port",
+    "subtopicId": "port-3",
+    "conceptId": "port-3",
+    "text": "Which of the following risks is best described as a financial risk?",
+    "options": [
+      "A. Credit",
+      "B. Solvency",
+      "C. Operational"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "A financial risk originates from the financial markets. Credit risk is one of three financial risks identified in the reading: Credit risk is the chance of loss due to an outside party defaulting on an obligation. Solvency risk depends at least in part on factors internal to the organization and operational risk is an internal risk arising from the people and processes within the organization.",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-introduction-to-risk-management-15",
+    "topicId": "port",
+    "subtopicId": "port-3",
+    "conceptId": "port-3",
+    "text": "Liquidity risk is most associated with:",
+    "options": [
+      "A. the probability of default.",
+      "B. a widening bid–ask spread.",
+      "C. a poorly functioning market."
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Liquidity risk is also called transaction cost risk. When the bid–ask spread widens, purchase and sale transactions become increasingly costly. The risk arises from the uncertainty of the spread.",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-introduction-to-risk-management-16",
+    "topicId": "port",
+    "subtopicId": "port-3",
+    "conceptId": "port-3",
+    "text": "An example of a non-financial risk is:",
+    "options": [
+      "A. market risk.",
+      "B. liquidity risk.",
+      "C. settlement risk."
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Settlement risk is related to default risk but deals with the timing of payments rather than the risk of default.",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-introduction-to-risk-management-17",
+    "topicId": "port",
+    "subtopicId": "port-3",
+    "conceptId": "port-3",
+    "text": "If a company has a one-day 5% Value at Risk of $1 million, this means:",
+    "options": [
+      "A. 5% of the time the firm is expected to lose at least $1 million in one day.",
+      "B. 95% of the time the firm is expected to lose at least $1 million in one day.",
+      "C. 5% of the time the firm is expected to lose no more than $1 million in one day."
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The VaR measure indicates the probability of a loss of at least a certain level in a time period.",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-introduction-to-risk-management-18",
+    "topicId": "port",
+    "subtopicId": "port-3",
+    "conceptId": "port-3",
+    "text": "An organization choosing to accept a risk exposure may:",
+    "options": [
+      "A. buy insurance.",
+      "B. enter into a derivative contract.",
+      "C. establish a reserve fund to cover losses."
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Risk acceptance is similar to self-insurance. An organization choosing to self-insure may set up a reserve fund to cover losses. Buying insurance is a form of risk transfer and using derivatives is a form of risk-shifting, not risk acceptance.",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-introduction-to-risk-management-19",
+    "topicId": "port",
+    "subtopicId": "port-3",
+    "conceptId": "port-3",
+    "text": "The choice of risk-modification method is based on:",
+    "options": [
+      "A. minimizing risk at the lowest cost.",
+      "B. maximizing returns at the lowest cost.",
+      "C. weighing costs versus benefits in light of the organization’s risk tolerance."
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Among the risk-modification methods of risk avoidance, risk acceptance, risk transfer, and risk shifting none has a clear advantage. One must weigh benefits and costs in light of the firm’s risk tolerance when choosing the method to use.",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-introduction-to-risk-management-20",
+    "topicId": "port",
+    "subtopicId": "port-3",
+    "conceptId": "port-3",
+    "text": "A risk metric that measures how different an actual investment outcome could be from what the investor expects is most likely a:",
+    "options": [
+      "A. vega.",
+      "B. duration.",
+      "C. standard deviation."
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-introduction-to-risk-management-21",
+    "topicId": "port",
+    "subtopicId": "port-3",
+    "conceptId": "port-3",
+    "text": "A top-down process that offers guidance and directs activities that seek to maximize the value of an enterprise is most likely an element of:",
+    "options": [
+      "A. risk governance.",
+      "B. risk infrastructure.",
+      "C. risk monitoring and mitigation."
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-introduction-to-risk-management-22",
+    "topicId": "port",
+    "subtopicId": "port-3",
+    "conceptId": "port-3",
+    "text": "Within a risk management framework, risk tolerance:",
+    "options": [
+      "A. and risk exposure should be kept in alignment.",
+      "B. includes the qualitative assessment and evaluation of risk.",
+      "C. is determined as a result of establishing how and where risk is taken."
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-introduction-to-risk-management-23",
+    "topicId": "port",
+    "subtopicId": "port-3",
+    "conceptId": "port-3",
+    "text": "Risk budgeting most likely:",
+    "options": [
+      "A. limits the cost of hedging a portfolio.",
+      "B. can be defined by a measure such as beta or scenario loss.",
+      "C. focuses on the appetite for risk and what exposures are acceptable."
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-introduction-to-risk-management-24",
+    "topicId": "port",
+    "subtopicId": "port-3",
+    "conceptId": "port-3",
+    "text": "Risk management is most likely the process by which an organization:",
+    "options": [
+      "A. minimizes its exposure to potential losses.",
+      "B. adjusts its risk to a predetermined level.",
+      "C. maximizes its risk-adjusted return."
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-introduction-to-risk-management-25",
+    "topicId": "port",
+    "subtopicId": "port-3",
+    "conceptId": "port-3",
+    "text": "The top level of a risk management system most likely is:",
+    "options": [
+      "A. risk governance.",
+      "B. strategic analysis or integration.",
+      "C. defined policies or procedures."
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-introduction-to-risk-management-26",
+    "topicId": "port",
+    "subtopicId": "port-3",
+    "conceptId": "port-3",
+    "text": "A good risk governance process would most likely:",
+    "options": [
+      "A. provide guidance on the size of the largest acceptable loss for the organization.",
+      "B. provide different risk targets for each unit within the organization.",
+      "C. be a bottom-up process that reflects the current risk exposures of all parts of the organization."
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-introduction-to-risk-management-27",
+    "topicId": "port",
+    "subtopicId": "port-3",
+    "conceptId": "port-3",
+    "text": "Among other things, an organization’s risk tolerance should most likely reflect its:",
+    "options": [
+      "A. perception of market stability.",
+      "B. size.",
+      "C. competitive position."
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-introduction-to-risk-management-28",
+    "topicId": "port",
+    "subtopicId": "port-3",
+    "conceptId": "port-3",
+    "text": "A major benefit of employing a risk budgeting process is that it most likely:",
+    "options": [
+      "A. allows the organization to determine its enterprise risk tolerance.",
+      "B. forces risk tradeoffs across the organization.",
+      "C. eliminates the need for hedging within the organization."
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-introduction-to-risk-management-29",
+    "topicId": "port",
+    "subtopicId": "port-3",
+    "conceptId": "port-3",
+    "text": "Which of the following pairs of risks are most closely related?",
+    "options": [
+      "A. Model risk and tail risk",
+      "B. Liquidity risk and operational risk",
+      "C. Credit risk and solvency risk"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-introduction-to-risk-management-30",
+    "topicId": "port",
+    "subtopicId": "port-3",
+    "conceptId": "port-3",
+    "text": "An example of risk transfer combined with self-insurance is most likely:",
+    "options": [
+      "A. a bond portfolio hedged with an interest rate option.",
+      "B. an insurance policy with a deductible.",
+      "C. a bank that establishes a loan loss reserve fund."
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  },
+  {
+    "id": "q-api-port-introduction-to-risk-management-31",
+    "topicId": "port",
+    "subtopicId": "port-3",
+    "conceptId": "port-3",
+    "text": "The German firm IHK AG has entered into a three-month forward currency contract to purchase USD35 million versus euros from US firm GED Corp. to hedge a future payment obligation. The US dollar appreciates 5% in the coming three months. IHK should most likely focus on:",
+    "options": [
+      "A. market risk.",
+      "B. liquidity risk.",
+      "C. counterparty risk."
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "",
+    "difficulty": 3,
+    "source": "cfai-les-api"
+  }
+]

@@ -1,0 +1,225 @@
+[
+  {
+    "id": "q-les-ethics-1",
+    "topicId": "ethics",
+    "subtopicId": "ethics-1",
+    "conceptId": "ethics-1",
+    "text": "Which of the following is correct with regard to the Standards of Professional Conduct?",
+    "options": [
+      "They address the risks and limitations of recommendations being made to clients.",
+      "They set ethical conduct requirements for members and candidates that have remained unchanged since their creation."
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "C is correct. Given the constant development of new and exotic financial instruments and strategies...",
+    "difficulty": 3,
+    "source": "cfai-les"
+  },
+  {
+    "id": "q-les-quant-rates-and-returns-1",
+    "topicId": "quant",
+    "subtopicId": "quant-1",
+    "conceptId": "quant-1",
+    "text": "Grupo Ignacia issued 10-year corporate bonds two years ago. The bonds pay an annualized coupon of 10.7 percent on a semiannual basis, and the current annualized YTM is 11.6 percent. The current price of Grupo Ignacia’s bonds (per MXN100 of par value) is closest to:",
+    "options": [
+      "MXN95.47.",
+      "MXN95.39.",
+      "MXN97.18."
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "C is correct. The coupon payments are 5.35 (=10.7/2), the discount rate is 5.8 percent (=11.6%/2) per period, and the number of periods is 16 (=8×2). Using Equation 6, the calculation is as follows: 95.39 = 5.35 1.058 + 5.35 1.058 2 + 5.35 1.058 3 + 5.35 1.058 4 + … + 5.35 1.058 14 + 5.35 1.058 15 + 105.35 1.058 16 . Alternatively, using the Microsoft Excel or Google Sheets PV function ( PV (0.058,16,5.35,100,0) ) also yields a result of MXN95.39. A is incorrect. MXN95.47 is the result when incorrectly using coupon payments of 10.7, a discount rate of 11.6 percent, and 8 as the number of periods. B is incorrect. MXN97.18 is the result when using the correct semiannual coupons and discount rate, but incorrectly using 8 as the number of periods.",
+    "difficulty": 3,
+    "source": "cfai-les"
+  },
+  {
+    "id": "q-les-quant-rates-and-returns-2",
+    "topicId": "quant",
+    "subtopicId": "quant-1",
+    "conceptId": "quant-1",
+    "text": "Mylandia Corporation pays an annual dividend to its shareholders, and its most recent payment was CAD2.40. Analysts following Mylandia expect the company’s dividend to grow at a constant rate of 3 percent per year in perpetuity. Mylandia shareholders require a return of 8 percent per year. The expected share price of Mylandia is closest to:",
+    "options": [
+      "CAD48.00.",
+      "CAD49.44.",
+      "CAD51.84."
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "B is correct. Mylandia’s next expected dividend is CAD2.472 (=2.40×1.03), and using Equation 14, 𝑃 𝑉 𝑡 = 2.40 ( 1 + 0.03 ) 0.08 − 0.03 = 2.472 0.05 = 49.44 .",
+    "difficulty": 3,
+    "source": "cfai-les"
+  },
+  {
+    "id": "q-les-quant-rates-and-returns-3",
+    "topicId": "quant",
+    "subtopicId": "quant-1",
+    "conceptId": "quant-1",
+    "text": "Suppose Mylandia announces that it expects significant cash flow growth over the next three years, and now plans to increase its recent CAD2.40 dividend by 10 percent in each of the next three years. Following the 10 percent growth period, Mylandia is expected to grow its annual dividend by a constant 3 percent indefinitely. Mylandia’s required return is 8 percent. Based upon these revised expectations, The expected share price of Mylandia stock is:",
+    "options": [
+      "CAD49.98.",
+      "CAD59.71.",
+      "CAD55.84."
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "C is correct. Following the first step, we observe the following expected dividends for Mylandia for the next three years: In 1 year: D1 = CAD2.64 (=2.40×1.10) In 2 years: D2 = CAD2.90 (=2.40×1.102) In 3 years: D3 = CAD3.19 (=2.40×1.103) The second step involves a lower 3 percent growth rate. At the end of year four, Mylandia’s dividend (D4 ) is expected to be CAD3.29 (=2.40×1.103×1.03). At this time, Mylandia’s expected terminal value at the end of three years is CAD65.80 using Equation 17, as follows: 𝐸 ( 𝑆 𝑡 + 𝑛 ) = 3.29 0.08 − 0.03 = 65.80 . Third, we calculate the sum of the present values of these expected dividends using Equation 16: 𝑃 𝑉 𝑡 = 2.64 1.08 + 2.90 1.08 2 + 3.19 1.08 3 + 65.80 1.08 3 = 59.71 .",
+    "difficulty": 3,
+    "source": "cfai-les"
+  },
+  {
+    "id": "q-les-quant-rates-and-returns-4",
+    "topicId": "quant",
+    "subtopicId": "quant-1",
+    "conceptId": "quant-1",
+    "text": "Consider a Swiss Confederation zero-coupon bond with a par value of CHF100, a remaining time to maturity of 12 years and a price of CHF89. In three years’ time, the bond is expected to have a price of CHF95.25. If purchased today, the bond’s expected annualized return is closest to:",
+    "options": [
+      "0.58 percent.",
+      "2.29 percent.",
+      "1.64 percent."
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "C is correct. The FV of the bond is CHF95.25, the PV is CHF89, and the number of annual periods (t) is 3. Using Equation 18, 2.29 percent = (95.25/89)(1/3) − 1. A is incorrect as the result is derived using t of 12. B is incorrect as this result is derived using a PV of CHF95.25 and an FV of 100.",
+    "difficulty": 3,
+    "source": "cfai-les"
+  },
+  {
+    "id": "q-les-quant-rates-and-returns-5",
+    "topicId": "quant",
+    "subtopicId": "quant-1",
+    "conceptId": "quant-1",
+    "text": "Mylandia Corporation stock trades at CAD60.00. The company pays an annual dividend to its shareholders, and its most recent payment of CAD2.40 occurred yesterday. Analysts following Mylandia expect the company’s dividend to grow at a constant rate of 3 percent per year. Mylandia’s required return is:",
+    "options": [
+      "8.00 percent.",
+      "7.12 percent.",
+      "7.00 percent."
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "C is correct. We may solve for required return based upon the assumption of constant dividend growth using Equation 21: 𝑟 = 2.40 ( 1.03 ) 60 + 0.03 = 0.0712 . B is incorrect as 7.00 percent is the result if we use the previous dividend of CAD2.40 instead of the next expected dividend. A is incorrect as 8.00 percent is simply the required return assumed from one of the Mylandia examples in Question Set 1 in which the price is solved to be a lower value.",
+    "difficulty": 3,
+    "source": "cfai-les"
+  },
+  {
+    "id": "q-les-quant-rates-and-returns-6",
+    "topicId": "quant",
+    "subtopicId": "quant-1",
+    "conceptId": "quant-1",
+    "text": "An analyst observes the benchmark Indian NIFTY 50 stock index trading at a forward price-to-earnings ratio of 15. The index’s expected dividend payout ratio in the next year is 50 percent, and the index’s required return is 7.50 percent. If the analyst believes that the NIFTY 50 index dividends will grow at a constant rate of 4.50 percent in the future, which of the following statements is correct?",
+    "options": [
+      "The analyst should view the NIFTY 50 as overpriced.",
+      "The analyst should view the NIFTY 50 as underpriced.",
+      "The analyst should view the NIFTY 50 as fairly priced."
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "B is correct. Using Equation 24, the previous input results in the following inequality: 15 < 0.50 0.075 − 0.045 = 16.67 . The above inequality implies that the analyst should view the NIFTY 50 as priced too low. The fundamental inputs into the equation imply a forward price to earnings ratio of 16.67 rather than 15. An alternative approach to answering the question would be to solve for implied growth using the observed forward price to earnings ratio of 15 and compare this to the analyst’s growth expectations: 15 = 0.50 0.075 − 𝑔 . Solving for g yields a result of 4.1667 percent. Since the analyst expects higher NIFTY 50 dividend growth of 4.50 percent, the index is viewed as underpriced.",
+    "difficulty": 3,
+    "source": "cfai-les"
+  },
+  {
+    "id": "q-les-quant-rates-and-returns-7",
+    "topicId": "quant",
+    "subtopicId": "quant-1",
+    "conceptId": "quant-1",
+    "text": "",
+    "options": [
+      "Opportunity 1",
+      "Indifferent between the two opportunities.",
+      "Opportunity 2"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "C is correct. Using cash flow additivity, compare the two opportunities by subtracting Opportunity 2 from Opportunity 1 yielding the following cash flows: Opportunity 1 – Opportunity 2\t0\t−30\t0\t34.992 Finding the present value of the above cash flows at 8 percent discount rate shows that both investment opportunities have the same present value. Thus, the two opportunities are economically identical, and there is no clear preference for one over the other.",
+    "difficulty": 3,
+    "source": "cfai-les"
+  },
+  {
+    "id": "q-les-quant-rates-and-returns-8",
+    "topicId": "quant",
+    "subtopicId": "quant-1",
+    "conceptId": "quant-1",
+    "text": "Italian one-year government debt has an interest rate of 0.73 percent; Italian two-year government debt has an interest rate of 1.29 percent. The breakeven one-year reinvestment rate, one year from now is closest to:",
+    "options": [
+      "1.01 percent.",
+      "1.85 percent.",
+      "1.11 percent."
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "C is correct. The one-year forward rate reflects the breakeven one-year reinvestment rate in one year, computed as follows: F 1,1 = (1+r 2)2/(1+r 1) – 1, F 1,1 = (1.0129)2/(1.0073) – 1 = 0.0185.",
+    "difficulty": 3,
+    "source": "cfai-les"
+  },
+  {
+    "id": "q-les-quant-time-value-of-money-in-finance-1",
+    "topicId": "quant",
+    "subtopicId": "quant-1",
+    "conceptId": "quant-1",
+    "text": "An analyst produces the following joint probability function for a foreign index (FI) and a domestic index (DI).   \tRDI = 30%\tRDI = 25%\tRDI = 15% RFI = 25%\t0.25\t \t  RFI = 15%\t \t0.50\t  RFI = 10%\t \t \t0.25  The covariance of returns on the foreign index and the returns on the domestic index is closest to:",
+    "options": [
+      "26.39.",
+      "26.56.",
+      "28.12."
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "B is correct. The covariance is 26.56, calculated as follows. First, expected returns are  E(RFI) = (0.25 × 25) + (0.50 × 15) + (0.25 × 10) = 6.25 + 7.50 + 2.50 = 16.25 and E(RDI) = (0.25 × 30) + (0.50 × 25) + (0.25 × 15) = 7.50 + 12.50 + 3.75 = 23.75.  Covariance is  Cov(RFI,RDI) =  ∑ 𝑖 ∑ 𝑗 𝑃 ( 𝑅 𝐹 𝐼 , 𝑖 , 𝑅 𝐷 𝐼 , 𝑗 ) ( 𝑅 𝐹 𝐼 , 𝑖 − 𝐸 𝑅 𝐹 𝐼 ) ( 𝑅 𝐷 𝐼 , 𝑗 − 𝐸 𝑅 𝐷 𝐼 ) = 0.25[(25 – 16.25)(30 – 23.75)] + 0.50[(15 – 16.25)(25 – 23.75)] + 0.25[(10 – 16.25)(15 – 23.75)] = 13.67 + (–0.78) + 13.67 = 26.56. Next Question",
+    "difficulty": 3,
+    "source": "cfai-les"
+  },
+  {
+    "id": "q-les-quant-statistical-measures-of-asset-returns-2",
+    "topicId": "quant",
+    "subtopicId": "quant-1",
+    "conceptId": "quant-1",
+    "text": "The best approach for creating a stratified random sample of a population involves:",
+    "options": [
+      "drawing an equal number of simple random samples from each subpopulation.",
+      "drawing simple random samples from each subpopulation in sizes proportional to the relative size of each subpopulation.",
+      "selecting every kth member of the population until the desired sample size is reached."
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "C is correct. Stratified random sampling involves dividing a population into subpopulations based on one or more classification criteria. Then, simple random samples are drawn from each subpopulation in sizes proportional to the relative size of each subpopulation. These samples are then pooled to form a stratified random sample.",
+    "difficulty": 3,
+    "source": "cfai-les"
+  },
+  {
+    "id": "q-les-quant-statistical-measures-of-asset-returns-3",
+    "topicId": "quant",
+    "subtopicId": "quant-1",
+    "conceptId": "quant-1",
+    "text": "A population has a non-normal distribution with mean µ and variance σ 2. The sampling distribution of the sample mean computed from samples of large size from that population will have:",
+    "options": [
+      "the same distribution as the population distribution.",
+      "its mean approximately equal to the population mean.",
+      "its variance approximately equal to the population variance."
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "B is correct. Given a population described by any probability distribution (normal or non-normal) with finite variance, the central limit theorem states that the sampling distribution of the sample mean will be approximately normal, with the mean approximately equal to the population mean, when the sample size is large.",
+    "difficulty": 3,
+    "source": "cfai-les"
+  },
+  {
+    "id": "q-les-quant-statistical-measures-of-asset-returns-4",
+    "topicId": "quant",
+    "subtopicId": "quant-1",
+    "conceptId": "quant-1",
+    "text": "A sample mean is computed from a population with a variance of 2.45. The sample size is 40. The standard error of the sample mean is closest to:",
+    "options": [
+      "0.039.",
+      "0.247.",
+      "0.387."
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "B is correct. Taking the square root of the known population variance to determine the population standard deviation (σ) results in  𝜎 = 2.45 = 1.565  .  The formula for the standard error of the sample mean (σX), based on a known sample size (n), is  𝜎 𝑋 = 𝜎 𝑛  .  Therefore,  𝜎 𝑋 = 1.565 40 = 0.247  . Previous Next Question",
+    "difficulty": 3,
+    "source": "cfai-les"
+  },
+  {
+    "id": "q-les-quant-statistical-measures-of-asset-returns-5",
+    "topicId": "quant",
+    "subtopicId": "quant-1",
+    "conceptId": "quant-1",
+    "text": "Compared with bootstrap resampling, jackknife resampling:",
+    "options": [
+      "is done with replacement.",
+      "usually requires that the number of repetitions is equal to the sample size.",
+      "produces dissimilar results for every run because resamples are randomly drawn."
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "B is correct. For a sample of size n, jackknife resampling usually requires n repetitions. In contrast, with bootstrap resampling, we are left to determine how many repetitions are appropriate.",
+    "difficulty": 3,
+    "source": "cfai-les"
+  }
+]

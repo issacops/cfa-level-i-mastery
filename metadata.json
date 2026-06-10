@@ -1,0 +1,5 @@
+{
+  "name": "Adaptive CFA Level I Learning System",
+  "description": "A closed-loop learning engine for CFA Level I candidates using active recall, spaced repetition, and AI-driven adaptation.",
+  "requestFramePermissions": []
+}

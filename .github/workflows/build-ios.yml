@@ -1,0 +1,42 @@
+name: Build iOS IPA
+on: [push, workflow_dispatch]
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: npm ci
+      - run: npm run build
+      - run: npx cap sync ios
+
+      - name: Create Export Options
+        run: |
+          cat > ExportOptions.plist << 'EOF'
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0"><dict><key>method</key><string>development</string></dict></plist>
+          EOF
+        working-directory: ios/App
+
+      - name: Build Archive
+        run: |
+          xcodebuild -workspace App.xcworkspace \
+            -scheme App -sdk iphoneos -configuration Release \
+            -archivePath build/App.xcarchive \
+            CODE_SIGN_IDENTITY="" CODE_SIGNING_REQUIRED=NO archive
+        working-directory: ios/App
+
+      - name: Export IPA
+        run: |
+          xcodebuild -exportArchive \
+            -archivePath build/App.xcarchive \
+            -exportPath build -exportOptionsPlist ExportOptions.plist
+        working-directory: ios/App
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CFA-Level-I-Mastery.ipa
+          path: ios/App/build/*.ipa

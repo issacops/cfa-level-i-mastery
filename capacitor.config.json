@@ -1,0 +1,8 @@
+{
+  "appId": "com.cfamastery.app",
+  "appName": "CFA Level I Mastery",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}

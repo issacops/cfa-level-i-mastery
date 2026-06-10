@@ -1,0 +1,115 @@
+{
+  "entities": {
+    "User": {
+      "title": "User Profile",
+      "description": "Stores user cognitive traits and overall progress.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "displayName": { "type": "string" },
+        "email": { "type": "string" },
+        "cognitiveTraits": {
+          "type": "object",
+          "properties": {
+            "speed": { "type": "number", "description": "Average time per question" },
+            "accuracy": { "type": "number", "description": "Overall accuracy" },
+            "trait": { "type": "string", "enum": ["Fast but careless", "Slow but accurate", "Memorizer", "Conceptual learner"] }
+          }
+        },
+        "studyPatterns": {
+          "type": "object",
+          "properties": {
+            "preferredTime": { "type": "string" },
+            "sessionFrequency": { "type": "number" }
+          }
+        }
+      },
+      "required": ["uid", "email"]
+    },
+    "Concept": {
+      "title": "CFA Concept",
+      "description": "A single micro-learning unit.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "topic": { "type": "string" },
+        "subtopic": { "type": "string" },
+        "title": { "type": "string" },
+        "explanation": { "type": "string" },
+        "difficulty": { "type": "number" },
+        "weightage": { "type": "number" }
+      },
+      "required": ["id", "topic", "title"]
+    },
+    "Mastery": {
+      "title": "User Mastery",
+      "description": "Tracks a user's progress on a specific concept.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "conceptId": { "type": "string" },
+        "masteryPercent": { "type": "number" },
+        "confidencePercent": { "type": "number" },
+        "lastReviewed": { "type": "string", "format": "date-time" },
+        "nextReviewDate": { "type": "string", "format": "date-time" },
+        "errorPatterns": { "type": "array", "items": { "type": "string" } },
+        "memoryStrength": { "type": "number" }
+      },
+      "required": ["uid", "conceptId"]
+    },
+    "Question": {
+      "title": "CFA Question",
+      "description": "Active recall question for a concept.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "conceptId": { "type": "string" },
+        "topicId": { "type": "string" },
+        "subtopicId": { "type": "string" },
+        "text": { "type": "string" },
+        "options": { "type": "array", "items": { "type": "string" } },
+        "correctAnswerIndex": { "type": "number" },
+        "explanation": { "type": "string" },
+        "difficulty": { "type": "number" },
+        "errorTags": { "type": "array", "items": { "type": "string" } }
+      },
+      "required": ["id", "conceptId", "topicId", "subtopicId", "text", "correctAnswerIndex"]
+    },
+    "Mistake": {
+      "title": "User Mistake",
+      "description": "A recorded error for the mistake journal.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "questionId": { "type": "string" },
+        "conceptId": { "type": "string" },
+        "userAnswer": { "type": "number" },
+        "errorType": { "type": "string", "enum": ["Conceptual gap", "Calculation mistake", "Misreading", "Guessing"] },
+        "timestamp": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "questionId", "timestamp"]
+    }
+  },
+  "firestore": {
+    "/users/{uid}": {
+      "schema": "User",
+      "description": "User profiles"
+    },
+    "/concepts/{conceptId}": {
+      "schema": "Concept",
+      "description": "CFA curriculum concepts"
+    },
+    "/mastery/{masteryId}": {
+      "schema": "Mastery",
+      "description": "User mastery records (composite key: uid_conceptId)"
+    },
+    "/questions/{questionId}": {
+      "schema": "Question",
+      "description": "Question bank"
+    },
+    "/mistakes/{mistakeId}": {
+      "schema": "Mistake",
+      "description": "User mistake journal"
+    }
+  }
+}
